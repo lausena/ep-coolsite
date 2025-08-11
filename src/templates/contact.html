@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block title %}Contact - Gabriel Sena{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <h1>Get In Touch</h1>
+    <p class="page-subtitle">Let's connect and discuss opportunities</p>
+</div>
+
+<section class="contact-content">
+    <div class="contact-info">
+        <h2>Contact Information</h2>
+        <div class="contact-methods">
+            <div class="contact-method">
+                <h3>Email</h3>
+                <p><a href="mailto:lau.sena.gabriel@gmail.com">lau.sena.gabriel@gmail.com</a></p>
+            </div>
+            <div class="contact-method">
+                <h3>LinkedIn</h3>
+                <p><a href="#" target="_blank">Connect with me on LinkedIn</a></p>
+            </div>
+            <div class="contact-method">
+                <h3>YouTube</h3>
+                <p><a href="#" target="_blank">Check out my YouTube channel</a></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="contact-form-section">
+        <h2>Send a Message</h2>
+        <form class="contact-form">
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" required>
+            </div>
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+    </div>
+</section>
+{% endblock %}
